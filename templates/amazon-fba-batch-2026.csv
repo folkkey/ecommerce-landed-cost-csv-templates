@@ -1,0 +1,11 @@
+sku,asin,title,origin_country,dest_country,hs_code,category_id,item_price,unit_cogs,shipping_cost,currency,quantity,distinct_item_lines,extra_tariff_rate,incoterm,target_margin_pct
+FBA-US-TEE-01,B0DEXAMPLE1,Heavyweight Cotton Knit T-Shirt (2-Pack),CN,US,610910,apparel_knit,48.00,11.50,9.50,USD,1,1,0.25,DDP,0.40
+FBA-US-SHOE-02,B0DEXAMPLE2,Breathable Mesh Running Sneakers,VN,US,640411,sneakers_textile,115.00,34.00,15.00,USD,1,1,0.00,DDP,0.42
+FBA-US-ELC-03,B0DEXAMPLE3,65W GaN 3-Port USB-C Travel Charger,CN,US,850440,consumer_electronics,42.00,11.00,6.50,USD,1,1,0.25,DDP,0.45
+FBA-DE-SKIN-04,B0DEXAMPLE4,Vitamin C 15% Brightening Serum Duo,US,DE,330499,cosmetics_skincare,58.00,14.50,12.00,EUR,1,2,0.00,IOSS,0.48
+FBA-FR-HOM-05,B0DEXAMPLE5,Ceramic Pour-Over Coffee Maker Set,CN,FR,691200,home_kitchen,82.00,21.00,14.00,EUR,1,2,0.00,IOSS,0.45
+FBA-GB-BAG-06,B0DEXAMPLE6,Full-Grain Crossbody Leather Tote,IT,GB,420221,leather_bags,148.00,44.00,16.00,GBP,1,1,0.00,DDP,0.46
+FBA-JP-WOV-07,B0DEXAMPLE7,Relaxed Linen Camp Collar Shirt,VN,JP,620590,apparel_woven,16000,4500,2000,JPY,1,1,0.00,DDP,0.44
+FBA-JP-KNT-08,B0DEXAMPLE8,Merino Wool Knit Pullover Hoodie,CN,JP,611011,apparel_knit,14000,4200,2200,JPY,1,1,0.00,DDP,0.42
+FBA-CA-SPT-09,B0DEXAMPLE9,Natural Cork Yoga Mat 4mm,PT,CA,950691,sporting_goods,92.00,24.00,14.00,CAD,1,1,0.00,DDP,0.45
+FBA-AU-TOY-10,B0DEXAMPLE0,Beechwood Montessori Block Set 48pc,PL,AU,950300,toys_games,79.00,21.00,15.00,AUD,1,1,0.00,DDP,0.45

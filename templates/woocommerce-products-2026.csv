@@ -1,0 +1,11 @@
+ID,Type,SKU,Name,Published,Regular price,Sale price,Categories,Tags,Weight (kg),Meta: _cogs_total_value,Meta: _hs_code,Meta: _country_of_origin
+1001,simple,WC-TEE-01,Organic Heavyweight Cotton T-Shirt,1,46.00,,Apparel > Knitwear,"tee, cotton, knit",0.29,11.20,610910,CN
+1002,simple,WC-LIN-02,Woven Relaxed Linen Shirt,1,82.00,74.00,Apparel > Shirts,"linen, shirt, woven",0.26,21.50,620590,VN
+1003,simple,WC-BAG-03,Full-Grain Leather Messenger Bag,1,158.00,,Accessories > Leather Bags,"leather, messenger bag, tote",0.72,44.00,420221,IT
+1004,simple,WC-SHOE-04,Textile Mesh Running Sneakers,1,115.00,,Footwear > Sneakers,"sneaker, athletic shoe",0.80,33.50,640411,VN
+1005,simple,WC-SKIN-05,Hyaluronic Barrier Repair Cream 50ml,1,54.00,,Beauty > Skincare,"skincare, cream, cosmetics",0.16,13.00,330499,KR
+1006,simple,WC-ELC-06,Compact 100W GaN USB-C Charger,1,59.00,52.00,Electronics > Chargers,"charger, usb-c, electronics",0.22,16.50,850440,CN
+1007,simple,WC-HOM-07,Double-Wall Borosilicate Matcha Set,1,64.00,,Home & Kitchen > Drinkware,"kitchen, glass, home",0.58,15.80,701349,CN
+1008,simple,WC-WTC-08,Minimalist 36mm Quartz Dress Watch,1,139.00,,Jewelry & Watches > Watches,"watch, wristwatch",0.11,36.00,910211,CN
+1009,simple,WC-SPT-09,Carbon Fiber Trekking Poles (Pair),1,89.00,,Sporting Goods > Hiking,"hiking, camping, sporting",0.48,25.00,950699,CN
+1010,simple,WC-TOY-10,Magnetic Geometric Tile Set (60-Pack),1,49.00,,Toys & Games > Educational,"toys, building block, puzzle",0.95,13.50,950300,CN
