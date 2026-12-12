@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Download Hub](https://img.shields.io/badge/Download%20Hub-GitHub%20Pages-1d4ed8.svg)](https://folkkey.github.io/ecommerce-landed-cost-csv-templates/)
+[![Powered by DutyMeter](https://dutymeter.com/badges/dutymeter-powered.svg)](https://dutymeter.com/)
 
 Ready-to-use, UTF-8 **2026–2027 landed cost CSV templates** for **Shopify, WooCommerce, Etsy, Amazon FBA, and Microsoft Excel / Google Sheets**, paired with a **zero-dependency Python 3 catalog validator** (`scripts/validate_catalog_csv.py`).
 
@@ -44,6 +45,9 @@ All templates in this repository drop directly into **DutyMeter Bulk CSV Simulat
 
 - **Landed Cost Spreadsheet Guide & Formula Reference:** https://dutymeter.com/templates/landed-cost-spreadsheet/
 - **Browser-Local Bulk CSV Simulator (Up to 10,000 SKUs, 0 bytes uploaded):** https://dutymeter.com/bulk-csv/
+- **HS Code Product & Chapter Finder (340+ SKUs, Fill Missing HS Codes Fast):** https://dutymeter.com/hs-code-chapter-finder/
+- **Tariff Repricing & Margin Recovery Calculator (DDP Retail & CPA Math):** https://dutymeter.com/tariff-repricing-margin-calculator/
+- **Global 32-Market De Minimis Thresholds Matrix (2026 Rules):** https://dutymeter.com/de-minimis-thresholds-2026/
 
 > **Privacy & Disclaimer:** Your supplier COGS stay 100% on your local machine when using `scripts/validate_catalog_csv.py` or DutyMeter's browser-RAM simulator. Tariff rates and formulas are non-binding 2026–2027 planning estimates; final assessments are determined by destination customs authorities.
 
