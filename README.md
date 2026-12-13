@@ -39,12 +39,20 @@ python3 scripts/validate_catalog_csv.py ~/Downloads/products_export.csv --json
 
 ---
 
-## Run Bulk 2026–2027 Landed Cost Simulation Privately
+## Run Bulk 2026–2027 Landed Cost Simulation Privately (+ CI/CD GitHub Action)
 
 All templates in this repository drop directly into **DutyMeter Bulk CSV Simulator** without reformatting:
 
+- **Browser-Local Bulk CSV Simulator (Up to 10,000 SKUs, 0 bytes uploaded — `$9.00` Lifetime Founder First-15 Pass with code `FOUNDER9`):** https://dutymeter.com/bulk-csv/ · [Pricing & `FOUNDER9` Offer](https://dutymeter.com/pricing/)
+- **GitHub Action — CI/CD Catalog Tariff & DDP Margin Audit (`dutymeter-tariff-audit-action`):** https://github.com/folkkey/dutymeter-tariff-audit-action
+- **Remote Streamable-HTTP MCP Server (`https://api.novaerp.vn/mcp/dutymeter`):** https://folkkey.github.io/dutymeter-mcp/ · [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.folkkey/dutymeter-mcp)
 - **Landed Cost Spreadsheet Guide & Formula Reference:** https://dutymeter.com/templates/landed-cost-spreadsheet/
-- **Browser-Local Bulk CSV Simulator (Up to 10,000 SKUs, 0 bytes uploaded):** https://dutymeter.com/bulk-csv/
+- **Watches & Fine Jewelry Import Duty Calculator (HS 7113 / 9101 / 9102):** https://dutymeter.com/watches-jewelry-import-duty-calculator/
+- **Localized Commercial Invoice & Japan Luxury Calculators:**
+  - 🇩🇪 **Handelsrechnung Generator (Zoll & IOSS 2026):** https://dutymeter.com/de/handelsrechnung-generator/
+  - 🇯🇵 **インボイス作成ツール (Commercial Invoice Generator JP):** https://dutymeter.com/ja/commercial-invoice-generator/
+  - 🇯🇵 **スニーカー・革靴 個人輸入 関税計算機 (HS 6403/6404 Quota & 60% Rule):** https://dutymeter.com/ja/sneakers-leather-shoes-import-duty-calculator/
+  - 🇯🇵 **ブランドバッグ・高級時計 関税・消費税計算機:** https://dutymeter.com/ja/brand-bag-watch-import-duty-calculator/
 - **HS Code Product & Chapter Finder (340+ SKUs, Fill Missing HS Codes Fast):** https://dutymeter.com/hs-code-chapter-finder/
 - **Tariff Repricing & Margin Recovery Calculator (DDP Retail & CPA Math):** https://dutymeter.com/tariff-repricing-margin-calculator/
 - **Global 32-Market De Minimis Thresholds Matrix (2026 Rules):** https://dutymeter.com/de-minimis-thresholds-2026/
